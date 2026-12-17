@@ -89,7 +89,7 @@ Plus a separate end-screen detector that reads YouTube metadata, falling back to
 ## Install
 
 ```bash
-git clone https://github.com/binay-py/youtube-premium.git
+git clone https://github.com/binay-py/premiumtube.git
 ```
 
 1. Open `chrome://extensions`
